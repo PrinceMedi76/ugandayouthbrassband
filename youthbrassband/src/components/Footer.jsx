@@ -47,16 +47,19 @@ const Footer = () => {
                     <div class="card-body">
                         <h4 class="card-title">CONTACTS</h4>
                         <p class="card-text">P.O. BOX 214788 Kampala - Uganda</p>
-                        <p class="card-subtitle text-black fg-3">Phone : <br/> +256 788446462 / +256 744999159</p>
-                        <p class="card-text">Email : <br/> ugandayouthbrassband@gmail.com</p>
-                        <p class="card-subtitle text-black fg-3">Location : <br/> Maganjo, Namalere Village, Wakiso District.</p>
+                        <p class="card-subtitle font-semibold phone">
+                            Phone :<br/>📞  <a href="tel:+256 788446462"> +256 788446462</a> / <a href="tel:+256 744999159">+256 744999159</a></p>
+                        <p class="card-subtitle font-semibold whatsapp">WhatsApp: <a href="https://wa.me/27744819226"
+                        target="_blank" rel="noopener noreferrer">+27744819226</a></p>
+                        <p class="">Email : 📩<br/> <a href="mailto:ugandayouthbrassband@gmail.com">ugandayouthbrassband@gmail.com</a></p>
+                        <p class="text-white">Location : <br/> Maganjo, Namalere Village, Wakiso District.</p>
                     </div>
                 </div>
                 <div class="footer-card col-12 col-lg-4" style={{maxWidth: "320px"}}>
                     <div class="card-body">
                         <h4 class="card-title">PARTNERS</h4>
                         <img class='card-p-logo' src='./images/Sounds.jpg' alt='...'/>
-                        <p class="card-subtitle text-black fg-3">Sounds Of Brass Radio<br/>UK - SME Awards Winner 2026</p>
+                        <p class="card-subtitle text-white fg-3">Sounds Of Brass Radio<br/>UK - SME Awards Winner 2026</p>
                         <a href="http://www.sounds-of-brass.co.uk/">Partner Website</a>
                         <button type="button" class="btn"><a href="https://www.sounds-of-brass.co.uk/african-youth-band-partner">Donate ❤️</a></button>
                     </div>
@@ -64,10 +67,10 @@ const Footer = () => {
                 <div class="footer-card col-12 col-lg-4" style={{maxWidth: "200px"}}>
                     <div class="card-body">
                         <h4 class="card-title">Donate</h4>
-                        <p class="text-black  fg-3">
+                        <p class="text-white  fg-3">
                             Donate Instruments, Mouthpieces, School Fees, <br/> Rehearsal space and Transport
                         </p>
-                        <p class="card-subtitle fg-success">
+                        <p class="card-subtitle ">
                             Your Support keeps the Music playing
                         </p>
                         <button type="button" class="btn"><a href="#">Donate ❤️</a></button>

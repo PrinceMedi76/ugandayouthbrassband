@@ -1,11 +1,20 @@
-import React from 'react'
 import Navbar from "../components/Navbar"
 import {motion} from "motion/react"
 import {Link} from "react-router-dom"
+import { FaShare } from "react-icons/fa6";
+import { IoIosSchool } from "react-icons/io";
+import { MdSpaceDashboard } from "react-icons/md";
+import { FaBusAlt } from "react-icons/fa";
+import { GiTrumpet } from "react-icons/gi";
+import { FaPhoneAlt } from "react-icons/fa";
+import { FaWhatsappSquare } from "react-icons/fa";
+import { MdEmail } from "react-icons/md";
+
 
 const SupportUs = () => {
   return (
-    <motion.div 
+    <div>
+      <motion.div 
     initial={{opacity:0, y:50}}
         whileInView={{opacity:1, y:0}}
         transition={{duration:0.6}}>
@@ -23,9 +32,128 @@ const SupportUs = () => {
                 <button type="button" className='home-btn' id="btn-involve">Support Us</button>
               </Link>
           </div>
-          
+
       </div>
     </motion.div>
+    <motion.div
+    initial={{opacity:0, y:50}}
+        whileInView={{opacity:1, y:0}}
+        transition={{duration:0.6}}>
+      <section className="support2">
+        <div>
+          <div className="top-support">
+            <div className="flex-3 top-head">
+              <h1> ----- STAND WITH OUR MEMBERS -----</h1>
+              <h2>Every Member Deserves a chance</h2>
+              <p>
+                Our members walk long distances to practice. Some come without shoes.
+                Some come hungry. Some come from homes where there is no hope. But when they hold an instrument, their eyes light up.
+              </p>
+              <p className="top-side">
+                Every donation, every instrument, every prayer, every share, matters. You are not just giving an instrument. You are giving a future.
+              </p>
+            </div>
+            <div className="flex-2">
+              <img src="/images/whitetraining.jpeg" alt="" className="w-110 h-90 rounded-xl" />
+            </div>
+          </div>
+
+
+          <div className="wedo">
+            <h>You can change that story today.</h>
+            <p>"How You Can Help"</p>
+          </div>
+          <div>
+            <div className="contains-inline">
+              <div class="card-group">
+                <div class="card">
+                  <div class="card-body">
+                    <div className="icon-div"><FaBusAlt color="yellow" size={20} className="icon"/></div>
+                    <h4 class="card-title fg-success">Transportation Vehicle</h4>
+                    <p class="card-text"><small class="small fg-2">Help Them to Practice</small></p>
+                    <p class="card-text">Many of our members walk a very long distance to come for practice,
+                 and then walk back home late in the evening, tired and sometimes in the dark.
+                  We humbly request a transportation vehicle to help them go back home safely
+                   after practice. A vehicle will protect them, give them rest, and keep them
+                    coming to practice without fear.</p>
+                    <img src="/images/van.jpg" alt="..." />
+                  </div>
+                  
+                </div>
+
+                <div class="card">
+                  <div class="card-body">
+                    <div className="icon-div"><FaBusAlt color="yellow" size={20} className="icon"/></div>
+                    <h4 class="card-title fg-success">Our Own Practice Space</h4>
+                    <p class="card-text"><small class="small fg-2">Our Own Practice Space</small></p>
+                    <p class="card-text">Right now, where we practice, we are renting the space.
+                 We do not own it. At any time, we can be told to leave. We humbly request support
+                  to own our own space for practice, a safe home where our members can practice,
+                   learn, and grow without fear of losing it. A home for UYBB will be a home for
+                    hope.</p>
+                    <img src="/images/house.jpg" alt="..." />
+                  </div>
+                  
+                </div>
+
+                <div class="card">
+                  <div class="card-body">
+                    <div className="icon-div"><FaBusAlt color="yellow" size={20} className="icon"/></div>
+                    <h4 class="card-title fg-success">School Support</h4>
+                    <p class="card-text"><small class="small fg-2">Keep a Child in School</small></p>
+                    <p class="card-text">Many of our members love music, but they struggle to stay in school
+                 because of school fees, books, and other needs. We humbly request support
+                  for school support, so that our members can stay in school, finish their
+                   education, and build a better future. Music plus education is a full future.</p>
+                   <img src="/images/school2.jpg" alt="..." />
+                  </div>
+                  
+                </div>
+
+                <div class="card">
+                  <div class="card-body">
+                    <div className="icon-div"><FaBusAlt color="yellow" size={20} className="icon"/></div>
+                    <h4 class="card-title fg-success">Donate Instrument</h4>
+                    <p class="card-text"><small class="small fg-2">Give Instrument a New Life</small></p>
+                    <p class="card-text">If you have an instrument you no longer use, consider donating it.
+                      A trumpet, trombone, euphonium,<br/> saxophone or bass instrument can become a new beginning.
+                    </p>
+                    <img src="/images/trumpet2.jpg" alt="..." />
+                  </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+          <h className="head font" id='motto'>
+            Motto: "We Raise Talents, Building Futures and Community Development. In Unity We Stand."
+          </h>
+          <div className="support-contact">
+            <h1>Contact Us To Support:</h1>
+            <p>Uganda Youth Brass Band (UYBB)</p>
+            <p>P.O. Box 214788 Kampala - Uganda</p>
+            <p>Namalere, Wakiso District, Uganda</p>
+            <p>Phone: <a href="tel:+256788446462">+256788446462</a> / <a href="tel:+256744999159">+256744999159</a></p>
+            <p>WhatsApp: <a href="http://wa.me/27744819226" target="_blank" rel="noopener noreferrer">+27744819226</a></p>
+            <p>Email: <a href="mailto:ugandayouthbrassband@gmail.com">ugandayouthbrassband@gmail.com</a></p>
+          </div>
+        </div>
+      </section>
+    </motion.div>
+    <div className='home-btns' id="supportdown-btn">
+              <Link to=''>
+                <button type="button" className='home-btn' id="btn-donate">Donate Now 🤍</button>
+              </Link>
+              <Link to=''>
+                <button type="button" className='home-btn' id="btn-involve">Contact Us</button>
+              </Link>
+              <h4 class="card-title">Share Our Story</h4>
+                    <p class="card-text">If you cannot give today, please share. Share our story. Share our website. Share our music. Your share can reach a donor who can help.
+                If you can help with any of these, you will change lives forever. 
+                You will help a member who eats one meal a day to stand on a global stage and
+                 smile with pride. You will turn pain into music, and struggle into hope.</p>
+          </div>
+    </div>
   )
 }
 

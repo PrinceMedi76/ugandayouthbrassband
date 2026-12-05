@@ -100,6 +100,19 @@ const AboutD = () => {
                 </div>
               </section>
             </motion.div>
+            <motion.div>
+              <div className='cert'>
+                <div className='flex-2'>
+                  <h1>Sounds Of Brass</h1>
+                  <p className='font-normal text-lg text-white'>Africa Youth Brass Band Official Partner</p>
+                  <img src='/images/Sounds.jpg' alt='' className='w-20 h-20 rounded-4xl'/>
+                </div>
+                <div className='flex-3'>
+                  <h1>Our Certificate Of Recognition</h1>
+                  <img src='/images/cert.jpg' alt='' className='w-80 h-70'/>
+                </div>
+              </div>
+            </motion.div>
     </div>
   )
 }
