@@ -18,6 +18,15 @@ const Gallery = () => {
   return (
     <div className="gallery">
       <Navbar />
+      <div className="gallery-header">
+        <h1>Our Story In Pictures</h1>
+        <p>
+          From 7 instruments to a movement of 102+ members. From a small ground in Namalere to recognition in the USA and UK.
+          Here you will see our members in Namalere, Wakiso District, and in Luzira,
+           Kampala District Branch,
+           practicing, performing, smiling, and dreaming big.
+        </p>
+      </div>
       <div className="gallery-images">
         {images.map((images) => (
           <motion.div

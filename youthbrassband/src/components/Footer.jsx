@@ -18,7 +18,7 @@ const Footer = () => {
             <div className='row gap-2 col-12 col-lg-4'>
                 <div className='footer-card relative col-12 col-lg-4' style={{maxWidth: "320px"}}>
                    <div className='card-logo'>
-                    <img src="./images/newlogo.png" class="card" alt="..."/>
+                    <img src="/images/newlogo.png" class="card" alt="..."/>
                    </div>
                     <div className='card-logo-links'>
                         <ul className='flex gap-5'>

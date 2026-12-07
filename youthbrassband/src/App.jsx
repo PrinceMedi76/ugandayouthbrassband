@@ -9,11 +9,14 @@ import NewStories from './components/NewStories'
 import Gallery from './components/Gallery'
 import AboutD from './components/AboutD'
 import SupportUs from './components/SupportUs'
+import ScrollToTop from './components/ScrollToTop'
+import VolunterWithUs from './components/VolunterWithUs'
 
 function App() {
   
 
   return (
+
     <>
       <Routes>
         <Route path='/' element={
@@ -28,7 +31,9 @@ function App() {
         <Route path='/gallery' element={<Gallery />} />
         <Route path='/aboutd' element={<AboutD />} />
         <Route path='/supportus' element={<SupportUs />} />
+        <Route path='/volunterwithus' element={<VolunterWithUs />} />
       </Routes>
+      <ScrollToTop />
       <Footer />
     </>
   )

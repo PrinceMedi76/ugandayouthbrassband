@@ -71,7 +71,7 @@ const Navbar = () => {
            <li class="nav-item hover-lift dropdown">
               <a class="nav-link" href="#">Get Involved</a>
               <ul className="dropdown-menu text-start">
-              <Link to=''>
+              <Link to='/volunterwithus'>
                 <li className="text-lg ">
                   <a href="">Volunteer With Us</a>
                 </li>

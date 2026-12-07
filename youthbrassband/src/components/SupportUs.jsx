@@ -28,11 +28,10 @@ const SupportUs = () => {
               <Link to=''>
                 <button type="button" className='home-btn' id="btn-donate">Donate Now 🤍</button>
               </Link>
-              <Link to=''>
-                <button type="button" className='home-btn' id="btn-involve">Support Us</button>
+              <Link to='/contactus'>
+                <button type="button" className='home-btn' id="btn-involve">Contact Us</button>
               </Link>
           </div>
-
       </div>
     </motion.div>
     <motion.div
@@ -65,12 +64,12 @@ const SupportUs = () => {
           </div>
           <div>
             <div className="contains-inline">
-              <div class="card-group">
+              <div class="card-group man">
                 <div class="card">
                   <div class="card-body">
                     <div className="icon-div"><FaBusAlt color="yellow" size={20} className="icon"/></div>
                     <h4 class="card-title fg-success">Transportation Vehicle</h4>
-                    <p class="card-text"><small class="small fg-2">Help Them to Practice</small></p>
+                    <p class="card-text "><small class="small fg-2">Help Them to Practice</small></p>
                     <p class="card-text">Many of our members walk a very long distance to come for practice,
                  and then walk back home late in the evening, tired and sometimes in the dark.
                   We humbly request a transportation vehicle to help them go back home safely
@@ -115,7 +114,7 @@ const SupportUs = () => {
                     <div className="icon-div"><FaBusAlt color="yellow" size={20} className="icon"/></div>
                     <h4 class="card-title fg-success">Donate Instrument</h4>
                     <p class="card-text"><small class="small fg-2">Give Instrument a New Life</small></p>
-                    <p class="card-text">If you have an instrument you no longer use, consider donating it.
+                    <p class="card-text nom">If you have an instrument you no longer use, consider donating it.
                       A trumpet, trombone, euphonium,<br/> saxophone or bass instrument can become a new beginning.
                     </p>
                     <img src="/images/trumpet2.jpg" alt="..." />
@@ -137,6 +136,21 @@ const SupportUs = () => {
             <p>WhatsApp: <a href="http://wa.me/27744819226" target="_blank" rel="noopener noreferrer">+27744819226</a></p>
             <p>Email: <a href="mailto:ugandayouthbrassband@gmail.com">ugandayouthbrassband@gmail.com</a></p>
           </div>
+          <div className="support-story">
+            <div className="container">
+              <h className="font-bold text-md text-[#066277]">Our Story</h><br/>
+              <h className=" font-bold text-2xl text-[#066277]">Share Our Story. Spread Hope.</h>
+              <p className="leading-6 text-md">
+                If you cannort give today, please share, share our story, share our website
+                , share our music. You share can reach a donor who can help.
+              </p>
+              <p className="leading-6">
+                If you can help with any of these, you will change lives of children forever. Yoy
+                will help a member who eats one meal a day to stand on a global stage and
+                smile with pride. You will turn pain into music, and struggle into hope.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
     </motion.div>
@@ -144,14 +158,9 @@ const SupportUs = () => {
               <Link to=''>
                 <button type="button" className='home-btn' id="btn-donate">Donate Now 🤍</button>
               </Link>
-              <Link to=''>
+              <Link to='/contactus'>
                 <button type="button" className='home-btn' id="btn-involve">Contact Us</button>
               </Link>
-              <h4 class="card-title">Share Our Story</h4>
-                    <p class="card-text">If you cannot give today, please share. Share our story. Share our website. Share our music. Your share can reach a donor who can help.
-                If you can help with any of these, you will change lives forever. 
-                You will help a member who eats one meal a day to stand on a global stage and
-                 smile with pride. You will turn pain into music, and struggle into hope.</p>
           </div>
     </div>
   )

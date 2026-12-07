@@ -155,6 +155,63 @@ body {
   color: white;
   margin-bottom: 20px;
 }
+.volunteer2 {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 15px;
+  padding: 20px;
+  width: 90%;
+  min-height: 80vh;
+}
+.volunteer2 h1 {
+  font-family: "Courgette", cursive;
+  font-weight: 600;
+  font-style:normal;
+  font-size: 70px;
+  padding: 10px;
+  color: white;
+}
+.volunteer2 h2 {
+  color: rgb(191, 239, 194);
+  font-weight:500;
+  font-size: 40px;
+  padding: 10px;
+  margin:0;
+}
+.volunteer2 h3 {
+  color: red;
+  font-weight:300;
+  font-size: 40px;
+  padding: 10px;
+  margin-top: 10px;
+}
+.volunteer-btn {
+  border-radius: 30px;
+  background-color: rgb(215, 40, 40);
+  color: white;
+  padding-left: 50px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 50px;
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.vtext {
+  font-family: "Permanent Marker", cursive;
+  font-weight:600;
+  font-size: 100px;
+  color: white;
+  position: absolute;
+  top: 95% ;
+  left: 78%;
+  transform: translate(-50%, -50%);
+  letter-spacing: 0.1rem;
+  line-height: 9.3;
+  z-index: 1000;
+}
 .top-support {
   display: flex;
   gap: 100px;
@@ -365,6 +422,33 @@ body {
     font-size: 60px;
     margin-left: 100px;
     color: rgb(222, 59, 59);
+}
+.scrollBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 600px;
+  z-index: 9999;
+  background-color: blueviolet;
+  color: #fff;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+.support-story {
+  display:block;
+  width: 100%;
+  height: fit-content;
+  padding: 20px;
+  border-radius: 15px;
+  background-color: rgb(235, 247, 231);
+}
+.nom {
+  margin-bottom: 60px;
+}
+.man {
+  font-family: "Courgette", cursive;
+  
 }
 .welcome-span {
   font-family: "Courgette", cursive;
@@ -950,7 +1034,7 @@ body {
   transition: all .2rem ease;
 }
 .gallery {
-  display: flex;
+  display: block;
   justify-content: center;
   align-items: center;
   background-size: cover;
@@ -969,10 +1053,30 @@ body {
   gap: 15px;
   width: 100%;
   padding: 15px;
-  margin-top: 100px;
+  margin-top: 5px;
   margin-bottom: 70px;
 }
-
+.gallery-header {
+  margin-top: 120px;
+  margin-bottom: 0;
+}
+.gallery-header h1 {
+  font-family: "Permanent Marker", cursive;
+  font-weight: 600;
+  font-size: 30px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  color: white;
+}
+.gallery-header p {
+  font-family: "Quicksand", sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  color: white;
+  font-weight:lighter;
+}
 .images{
   display: grid;
   justify-content: center;
