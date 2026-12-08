@@ -11,6 +11,9 @@ import AboutD from './components/AboutD'
 import SupportUs from './components/SupportUs'
 import ScrollToTop from './components/ScrollToTop'
 import VolunterWithUs from './components/VolunterWithUs'
+import JoinUs from './components/JoinUs'
+import Reels from './components/Reels'
+import Media from './components/Media'
 
 function App() {
   
@@ -32,6 +35,9 @@ function App() {
         <Route path='/aboutd' element={<AboutD />} />
         <Route path='/supportus' element={<SupportUs />} />
         <Route path='/volunterwithus' element={<VolunterWithUs />} />
+        <Route path='/joinus' element={<JoinUs />} />
+        <Route path='/reels' element={<Reels />} />
+        <Route path='/media' element={<Media />} />
       </Routes>
       <ScrollToTop />
       <Footer />

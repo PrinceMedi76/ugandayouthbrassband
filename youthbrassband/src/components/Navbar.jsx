@@ -54,8 +54,8 @@ const Navbar = () => {
           <li class="nav-item hover-lift dropdown">
             <a class="nav-link" href="#">Media & Press</a>
             <ul className="dropdown-menu">
-              <Link to=''><li><a href="">Media</a></li></Link>
-              <Link to=''><li><a href=""></a>Reels</li></Link>
+              <Link to='/media'><li><a href="">Media</a></li></Link>
+              <Link to='/reels'><li><a href="">Reels</a></li></Link>
               <Link to='/gallery'>
                 <li>
                   <a href="">Gallery</a>
@@ -76,7 +76,7 @@ const Navbar = () => {
                   <a href="">Volunteer With Us</a>
                 </li>
               </Link>
-              <Link to=''>
+              <Link to='/joinus'>
                 <li>
                   <a href="">Join Us</a>
                 </li>

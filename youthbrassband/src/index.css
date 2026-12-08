@@ -199,6 +199,42 @@ body {
   font-size: 20px;
   font-weight: 500;
 }
+.joinus2 {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 30px; 
+  padding: 20px;
+  width: 90%;
+  min-height: 80vh;
+}
+.joinus-content {
+  display: flex;
+  gap: 70px;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+  font-family: "Permanent Marker", cursive;
+  font-weight: 600;
+  font-style:normal;
+  font-size: 20px;
+  padding: 10px;
+  color: white;
+  margin-top: 40px;
+}
+.joinus-header {
+  background-color: rgb(215, 40, 40);
+  width: 100%;
+  border-radius: 50px;
+  font-family: "Courgette", cursive;
+  font-weight: 600;
+  font-style:normal;
+  font-size: 20px;
+  padding: 10px;
+  color: white;
+  padding-left: 0;
+}
 .vtext {
   font-family: "Permanent Marker", cursive;
   font-weight:600;
@@ -272,6 +308,30 @@ body {
   background: linear-gradient(to bottom,
  #0b8196 0%, #066277 45%, #033944 100%);
 }
+.joinus {
+  padding-top: 25vh;
+  z-index: 1000;
+  width: 100%;
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,.55)),url('/images/joinus.jpg');
+  background-position:center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-bottom: 20px;
+}
+.volunteerWithUs {
+  padding-top: 25vh;
+  z-index: 1000;
+  width: 100%;
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,.55)),url('/images/volunteer.jpg');
+  background-position:center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-bottom: 20px;
+}
 .supportus {
   padding-top: 25vh;
   z-index: 1000;
@@ -283,6 +343,12 @@ body {
   background-repeat: no-repeat;
   background-size: cover;
   padding-bottom: 20px;
+}
+.volunteer-footer-img {
+  width: 100%;
+  height: 50%;
+  margin-top: 20px;
+  margin-bottom: 0;
 }
 .contains-inline .card .card-body {
   border-radius: 0%;
@@ -823,15 +889,34 @@ body {
   padding-left: 15px;
   padding-top: 5px;
 }
+.names input{
+  width: 100%;
+  margin-top: 10px;
+}
+.volunteer-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+  padding: 30px;
+  width: 60%;
+  margin-top: 20px;
+  background-color: white;
+  color: #6c757d;
+  border-top: 2px solid red;
+  margin-top: 30px;
+  border-radius: 20px;
+}
 .aboutus-feedback {
   display: flex;
   justify-content:flex-start;
   align-items:flex-start;
   text-align:start;
-  background-color:rgb(227, 108, 108);
+  background-color:rgb(237, 42, 42);
   margin: 15px;
   padding: 20px;
-  width: 95%;
+  width: 100%;
   min-height: 90vh;
 }
 .aboutus {
@@ -881,6 +966,9 @@ body {
   justify-content: space-between;
   gap: 10px;
   padding-top: 10px;
+}
+.form-field {
+  margin-top: 20px;
 }
 .aboutus-links .icon-b:hover {
   transform: rotate(23deg);

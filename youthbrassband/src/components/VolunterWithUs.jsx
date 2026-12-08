@@ -8,7 +8,7 @@ const VolunterWithUs = () => {
     initial={{opacity:0, y:50}}
         whileInView={{opacity:1, y:0}}
         transition={{duration:0.6}}>
-      <div className="supportus">
+      <div className="volunteerWithUs">
         <Navbar />
          <section className='container support'>
             <h1 className='volunteer '>Uganda Youth Brass Band</h1>
@@ -51,24 +51,28 @@ const VolunterWithUs = () => {
                 </motion.div>
                 <button type="button" className='volunteer-btn'>Volunteer</button>
                 </div>
-                <section>
+                <div className='flex justify-center'>
+                    <div className='volunteer-footer'>
                     <div>
-                        <div>
-                            <p>Join volunteers from 10+ countries around the world</p>
-                        </div>
-                        <div>
-                            <div>
-                                <h>Fill the Form and Become a Volunteer</h>
-                                <h>Complete the Form</h>
-                            </div>
-                            <div>
-                                <p>The Uganda Youth Brass Band dedication to these children is truly inspiring. Their efforts create a lasting impact on the lives of these youngsters.</p>
-                            </div>
-                        </div>
+                        <h className='text-3xl font-bold text-red-500 '>182+</h>
+                        <p className='text-lg font-light'>Children Helped</p>
                     </div>
-                </section>
+                    <div>
+                        <h className='text-3xl font-bold text-blue-500 '>10+</h>
+                        <p className='text-lg font-light'>Volunteers/ Trainers</p>
+                    </div>
+                    <div>
+                        <h className='text-3xl font-bold text-green-500 '>15+</h>
+                        <p className='text-lg font-light'>Programs Supported</p>
+                    </div>
+                </div>
+                </div>
             </div>
+            <div className='volunteer-footer-img'>
+                    <img src="/images/volunteer-bg.jpg" alt="volunteer-footer"/>
+                </div>
         </motion.div>
+        
     </>
   )
 }
