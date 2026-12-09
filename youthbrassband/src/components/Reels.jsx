@@ -1,10 +1,57 @@
-import React from 'react'
+import { motion } from 'framer-motion'
+import Navbar from './Navbar'
 
 const Reels = () => {
+  const reels = [
+    "DgAv84tI8AE",
+    "DgF4rHood-A",
+    "DfnERB0IqY7",
+    "DfaJdZ6o_Ey",
+    "DfIyGVdI4mQ",
+    "DfCW_jWIP-A",
+    "De7MzuvodhY",
+    "De4r4vFouRB",
+    "DecR5n_oyV5",
+    "Dei1q_ooyZu",
+    "DeGj2RKIF2T",
+    "DdJeHNeoh7I",
+    "DcQZ-dYo2YT",
+
+  ]
   return (
-    <div>
-      
-    </div>
+    <>
+      <motion.div 
+    initial={{opacity:0, y:50}}
+        whileInView={{opacity:1, y:0}}
+        transition={{duration:0.6}}>
+      <div className="reels">
+        <Navbar />
+         <section className='container support'>
+            <h1 className='volunteer '>Uganda Youth Brass Band</h1>
+            <h1 className='volunteer'>Instagram Reels</h1>
+          </section>
+          <div className='vtext'>
+            <p>Talents</p>
+          </div>
+      </div>
+    </motion.div>
+    <section>
+      <div className='reels-grid'>
+        {reels.map((id) => (
+          <div className='reels-item' key={id}>
+            <iframe
+              src={`https://www.instagram.com/reel/${id}/embed`}
+              width="400"
+              height="480"
+              frameBorder="0"
+              allowFullScreen
+              allow='autoplay'
+            ></iframe>
+          </div>
+        ))}
+      </div>
+    </section>
+    </>
   )
 }
 
