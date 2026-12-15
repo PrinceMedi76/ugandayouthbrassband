@@ -165,6 +165,44 @@ body {
   width: 90%;
   min-height: 80vh;
 }
+#feedbtn {
+  width: 100%;
+  border: 2px solid rgb(73, 247, 73);
+  color: rgb(73, 247, 73);
+  padding:10px;
+  border-radius: 10px;
+  margin-top: 8px;
+  font-weight: 400;
+}
+#form-text {
+  display: none;
+  justify-content: center;
+  text-align: center;
+  margin-top: 9px;
+}
+.tick {
+  border-radius: 50%;
+  border: 2px solid rgb(73, 247, 73);
+  padding: 2px;
+}
+.message  {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  gap: 5px;
+  color: white;
+  transform: translate(-50%,-50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: black;
+  padding: 15px;
+  width: 300px;
+  height: fit-content;
+  border-radius: 15px;
+}
 .media-content {
   display: grid;
   gap: 40px;
@@ -1028,6 +1066,7 @@ body {
 }
 .form-field {
   margin-top: 20px;
+  position: relative;
 }
 .aboutus-links .icon-b:hover {
   transform: rotate(23deg);

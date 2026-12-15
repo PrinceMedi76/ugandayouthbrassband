@@ -25,7 +25,7 @@ const SupportUs = () => {
             <h1>We need Your Support</h1>
           </section>
           <div className='home-btns'>
-              <Link to=''>
+              <Link to='/supportus'>
                 <button type="button" className='home-btn' id="btn-donate">Donate Now 🤍</button>
               </Link>
               <Link to='/contactus'>
