@@ -181,16 +181,19 @@ const About = () => {
                     <p className="font-light flex justify-center text-white">Founder</p>
                     </span>
                     <span>
-                    <img className="avatar-img" src="/images/logo.jpg" alt="mdo"/>
-                    <h className='font-semibold flex justify-center text-white'>DENNIS WASSWA</h>
+                    <img className="avatar-img" src="/images/LULE FAITH Secretary.jpg" alt="mdo"/>
+                    <h className='font-semibold flex justify-center text-white'>LULE FAITH</h>
+                    <p className="font-light flex justify-center text-white">Secretary</p>
                     </span>
                     <span>
-                    <img className="avatar-img" src="/images/DIR DENNIS WASSWA.jpg" alt="mdo"/>
-                    <h className='font-semibold flex justify-center text-white'>DENNIS WASSWA</h>
+                    <img className="avatar-img" src="/images/LUYINDA JACKSON Treasurer.jpg" alt="mdo"/>
+                    <h className='font-semibold flex justify-center text-white'>LUYINDA JACKSON</h>
+                    <p className="font-light flex justify-center text-white">Treasurer</p>
                     </span>
                     <span>
-                    <img className="avatar-img" src="/images/DIR DENNIS WASSWA.jpg" alt="mdo"/>
+                    <img className="avatar-img" src="/images/NANKEEZI MARIAM Youth Representative.JPG" alt="mdo"/>
                     <h className='font-semibold flex justify-center text-white'>DENNIS WASSWA</h>
+                    <p className="font-light flex justify-center text-white">Youth Representative</p>
                     </span>
                 </div>
             </div>

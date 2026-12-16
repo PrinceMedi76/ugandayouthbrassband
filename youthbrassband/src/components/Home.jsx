@@ -1,4 +1,8 @@
 import {motion } from "motion/react"
+import { FaHandHoldingMedical } from "react-icons/fa6";
+import { IoSchoolSharp } from "react-icons/io5";
+import { GiMusicalScore } from "react-icons/gi";
+import { GiLovers } from "react-icons/gi";
 
 const Home = () => {
   return (
@@ -90,7 +94,30 @@ const Home = () => {
         </div>
       </motion.div>
       <motion.div>
-        <section>
+        <section className="services">
+          <div className="container">
+            <h className="text-xl text-gray-500 font-bold">Services</h>
+            <p className="font-semibold text-5xl">What we do 
+              <span className="font-light text-4xl"> for Children</span></p>
+            <div className="serve">
+              <div>
+                <FaHandHoldingMedical size={90} color="red"/>
+                <p className="font-medium gap-2 text-lg">Offer Medical Help</p>
+              </div>
+              <div>
+                <IoSchoolSharp size={90} color="red"/>
+                <p className="font-medium gap-2 text-lg">School Sponsorship</p>
+              </div>
+              <div>
+                <GiMusicalScore size={90} color="red"/>
+                <p className="font-medium gap-2 text-lg">Certificate in Music Reading</p>
+              </div>
+              <div>
+                <GiLovers size={90} color="red"/>
+                <p className="font-medium gap-2 text-lg">Love & Care</p>
+              </div>
+            </div>
+          </div>
           <div>
             <h5>What we do</h5>
             <h2>Uganda Youth Brass Band Projects</h2>

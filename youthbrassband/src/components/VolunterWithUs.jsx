@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import Navbar from './Navbar'
+import { Link } from 'react-router-dom'
 
 const VolunterWithUs = () => {
   return (
@@ -49,7 +50,9 @@ const VolunterWithUs = () => {
                     and unforgettable. This guide contains everything you need to prepare for your trip.
                 </p>
                 </motion.div>
-                <button type="button" className='volunteer-btn'>Volunteer</button>
+                <Link to='/joinus'>
+                    <button type="button" className='volunteer-btn'>Volunteer</button>
+                </Link>
                 </div>
                 <div className='flex justify-center'>
                     <div className='volunteer-footer'>
