@@ -118,15 +118,30 @@ const Home = () => {
               </div>
             </div>
           </div>
-          <div>
+          <div className="services-subtitle">
             <h5>What we do</h5>
-            <h2>Uganda Youth Brass Band Projects</h2>
+            <h2>Uganda Youth Brass Band <span className="font-light">Projects</span></h2>
             <p>At UYBB, we're committed to creating lasting change in communities through targeted
               programs that address critical needs. Our initiatives focus on providing
                immediate relief while building foundations for sustainable development.</p>
           </div>
+          <div className="aims">
+            <div className="container">
+              <img src="/images/white2.jpeg" alt="" />
+              <img src="/images/white3.jpeg" alt="" />
+              <img src="/images/paradekids.jpeg" alt="" />
+              <img src="/images/schoolkids.jpeg" alt="" />
+              <img src="/images/img4.jpg" alt="" />
+              <img src="/images/img5.jpg" alt="" />
+            </div>
+          </div>
         </section>
       </motion.div>
+      <div className="sub">
+        <h className="text-4xl font-semibold">Subscribe.</h>
+        <input type="email" id="sub-mail" placeholder="Enter your E-mail"/>
+        <button type="submit" id="sub-btn">Submit</button>
+      </div>
     </div>
   )
 }

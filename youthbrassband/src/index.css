@@ -1327,7 +1327,7 @@ body {
 }
 .services {
   width: 100%;
-  height: 100vh;
+  
   justify-content: center;
   align-items: center;
   padding: 10px;
@@ -1348,6 +1348,60 @@ body {
   justify-content: center;
   text-align: center;
   align-items: center;
+}
+.services-subtitle {
+  width: 100%;
+}
+.services-subtitle h5 {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: rgb(155, 153, 153);
+  font-family: "Quicksand", cursive;
+}
+.services-subtitle h2{
+  font-size: 35px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #4a4c70;
+  font-family: Quicksand, sans-serif;
+}
+.services-subtitle p{
+  line-height: 1.6;
+}
+.aims {
+  padding: 20px;
+  width: 100%;
+  
+}
+.aims .container img{
+  width: 350px;
+  height: 350px;
+}
+.aims .container {
+  display: grid;
+  gap: 0;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+}
+.sub {
+  width: 100%;
+  background-color: #343877;
+  padding: 60px 0px;
+  display: flex;
+  justify-content: space-between;
+}
+.sub input {
+  width: 40%;
+  outline: none;
+  
+  border-bottom: 2px solid #4d4b84;
+}
+#sub-btn {
+  border: 2px solid red;
+  border-radius: 15px;
+  background-color: transparent;
+  padding: 10px 20px 10px 20px;
+  margin-right: 20px;
 }
 
 
