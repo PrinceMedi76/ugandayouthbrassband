@@ -64,7 +64,7 @@ const About = () => {
                                 see them playing music.
                             </p><br/>
                             <p>
-                                Through UYBB, DEnnis trains, mentors, and guides our members aged 8 to 25 years in brass music, discipline
+                                Through UYBB, Dennis trains, mentors, and guides our members aged 8 to 25 years in brass music, discipline
                                 ,life skills, and leadership. Under his leadership, our members learn how to play trumpets, trombone, euphonium,
                                 tenor horn and Balton. While also learning integrity, excellence, unity, respect and service.
                             </p><br/>
@@ -161,7 +161,7 @@ const About = () => {
                         for continuous support.
                     </p><br/>
                     <p className="leading-12">She came all the way from Germany and volunteered with us,
-                        conducting a master class with Uganda youth children at Namalere.
+                        conducting a master class with Uganda Youth Brass Band children at Namalere.
                     </p>
                 </div>
             </div>
@@ -192,7 +192,7 @@ const About = () => {
                     </span>
                     <span>
                     <img className="avatar-img" src="/images/NANKEEZI MARIAM Youth Representative.JPG" alt="mdo"/>
-                    <h className='font-semibold flex justify-center text-white'>DENNIS WASSWA</h>
+                    <h className='font-semibold flex justify-center text-white'>NANKEEZI MARIAM</h>
                     <p className="font-light flex justify-center text-white">Youth Representative</p>
                     </span>
                 </div>

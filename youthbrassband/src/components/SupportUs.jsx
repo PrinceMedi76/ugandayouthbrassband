@@ -82,7 +82,7 @@ const SupportUs = () => {
 
                 <div class="card">
                   <div class="card-body">
-                    <div className="icon-div"><FaBusAlt color="yellow" size={20} className="icon"/></div>
+                    <div className="icon-div"><MdSpaceDashboard color="yellow" size={20} className="icon"/></div>
                     <h4 class="card-title fg-success">Our Own Practice Space</h4>
                     <p class="card-text"><small class="small fg-2">Our Own Practice Space</small></p>
                     <p class="card-text">Right now, where we practice, we are renting the space.
@@ -97,7 +97,7 @@ const SupportUs = () => {
 
                 <div class="card">
                   <div class="card-body">
-                    <div className="icon-div"><FaBusAlt color="yellow" size={20} className="icon"/></div>
+                    <div className="icon-div"><IoIosSchool color="yellow" size={20} className="icon"/></div>
                     <h4 class="card-title fg-success">School Support</h4>
                     <p class="card-text"><small class="small fg-2">Keep a Child in School</small></p>
                     <p class="card-text">Many of our members love music, but they struggle to stay in school
@@ -111,7 +111,7 @@ const SupportUs = () => {
 
                 <div class="card">
                   <div class="card-body">
-                    <div className="icon-div"><FaBusAlt color="yellow" size={20} className="icon"/></div>
+                    <div className="icon-div"><GiTrumpet color="yellow" size={20} className="icon"/></div>
                     <h4 class="card-title fg-success">Donate Instrument</h4>
                     <p class="card-text"><small class="small fg-2">Give Instrument a New Life</small></p>
                     <p class="card-text nom">If you have an instrument you no longer use, consider donating it.
@@ -132,9 +132,9 @@ const SupportUs = () => {
             <p>Uganda Youth Brass Band (UYBB)</p>
             <p>P.O. Box 214788 Kampala - Uganda</p>
             <p>Namalere, Wakiso District, Uganda</p>
-            <p>Phone: <a href="tel:+256788446462">+256788446462</a> / <a href="tel:+256744999159">+256744999159</a></p>
-            <p>WhatsApp: <a href="http://wa.me/27744819226" target="_blank" rel="noopener noreferrer">+27744819226</a></p>
-            <p>Email: <a href="mailto:ugandayouthbrassband@gmail.com">ugandayouthbrassband@gmail.com</a></p>
+            <p className="flex gap-2"><FaPhoneAlt color="green" size={22}/>Phone: <a href="tel:+256788446462">+256788446462</a> / <a href="tel:+256744999159">+256744999159</a></p>
+            <p className="flex gap-2"><FaWhatsappSquare color="green" size={22}/>WhatsApp: <a href="http://wa.me/27744819226" target="_blank" rel="noopener noreferrer">+27744819226</a></p>
+            <p className="flex gap-2"><MdEmail size={22} color="blue"/>Email: <a href="mailto:ugandayouthbrassband@gmail.com">ugandayouthbrassband@gmail.com</a></p>
           </div>
           <div className="support-story">
             <div className="container">
@@ -145,7 +145,7 @@ const SupportUs = () => {
                 , share our music. You share can reach a donor who can help.
               </p>
               <p className="leading-6">
-                If you can help with any of these, you will change lives of children forever. Yoy
+                If you can help with any of these, you will change lives of children forever. You
                 will help a member who eats one meal a day to stand on a global stage and
                 smile with pride. You will turn pain into music, and struggle into hope.
               </p>

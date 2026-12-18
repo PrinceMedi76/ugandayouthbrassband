@@ -31,7 +31,7 @@ const AboutD = () => {
                               He founded UYBB in March 2024 with only 7 instruments and a dream. Today, through discipline, love, and hard work with no time to relax,
                               he leads 102+ members in Namalere and Luzira toward the global stage.
                             </p><br/>
-                            <h className='font-bold text-lg text-red-300 font-sans'>My name is Dennis Wasswa, also known as Legend Trumpeter.</h>
+                            <h className='font-bold text-lg text-red-300 font-sans'>My name is Dennis Wasswa, also known as Teacher Legend.</h>
                             <p>
                               I started Uganda Youth Brass Band in March 2024, in Namalere, Wakiso District, Uganda, with only 7 instruments: 4 trumpets, 1 trombone, 1 euphonium, 1 tenor horn, and 1 Balton. That was all we had. No money. No practice space of our own. No uniforms. Just hope.
                             </p><br/>
@@ -76,25 +76,33 @@ const AboutD = () => {
                   </p>
                   <p>Our Partner's page: <a href='https://www.sounds-of-brass.co.uk'>Page Link</a></p>
                   <p>This partnership is proof that our hard work, discipline, and dedication are being recognized beyond Uganda, in the UK and around the world.</p>
-                  <h1>Featured 2 Times in Drum Corps World Magazine, USA</h1>
-                  <p>UYBB has been featured 2 times in Drum Corps World Magazine, USA.</p>
+                  <h1>Featured 3 Times in Drum Corps World Magazine, USA</h1>
+                  <p>We have been featured 3 times in Drum Corps World Magazine, USA.</p>
                   <div>
-                    <h>First Feature:</h>
+                    <h1>First Feature :</h1>
                     <p>Vol 55 No 6, July 2026, page 33
                        We were first featured by the late Steve Vickers, a well known Drum Corps publisher. May his soul rest in peace. He believed in us, Uganda Youth Brass Band (UYBB), when many did not know us. He gave our story a voice in America. We will always remember him.
                     </p>
-                    <h1>Second Feature:</h1>
+                    <p className='text-green-500'>Read here : <a href='https://www.drumcorpsworld.com'>Link address</a></p>
+                    <h1>Second Feature :</h1>
                     <p>
-                      1 November 2026, Vol 55, No 13, pages 38 to 41
+                      November 1st, 2026. Vol 55, No 13, pages 38 to 41<br/>
                       Our second feature was published by Mr. Gary J Dickelman, who took up the part of the late Mr. Steve Vickers to continue with the work of the late Steve Vickers. We really appreciate his effort as well.
                       He kept the light burning and he kept believing in UYBB.
                     </p>
                     <p className='text-green-500'>
-                      Magazine Link : <a href='https://www.drumcorpsworld.com/viewer/default.html?pdf=November-01-2026-v55n13.pdf#article=uganda-youth-brass-band-update&p=38'>Link address</a>
+                      Desktop edition : <a href='https://www.drumcorpsworld.com/viewer/default.html?pdf=November-01-2026-v55n13.pdf#article=uganda-youth-brass-band-update&p=38'>Link address</a>
                     </p>
                     <p className='text-green-500'>
-                      Drumcorpsworld Link : <a href='https://www.drumcorpsworld.com/2026/11/uganda-youth-brass-band/'>Link address</a>
-                    </p><br/>
+                      Mobile edition : <a href='https://www.drumcorpsworld.com/2026/11/uganda-youth-brass-band/'>Link address</a>
+                    </p>
+                    <h1>Third Feature :</h1>
+                    <p>December 1st, 2026. Vol 55, Number 14 - Page 86<br/>
+                    The largest DCW issue ever. UYBB December update
+                    </p>
+                    <p className='text-green-500'>Article view : <a href='https://www.drumcorpsworld.com/2026/12/uybb-december-update/'>Link address</a></p>
+                    <p className='text-green-500'>Page view : <a href='https://www.drumcorpsworld.com/viewer/default.html?pdf=December-01-2026-v55n14.pdf#article=uganda-youth-brass-band-december-2026-update&p=86'>Link address</a></p>
+                    <p className='text-green-500'>Full PDF via WeTransfer : <a href='https://we.tl/t-dfJ63uTQ3RTYEiAA'>Link address</a></p><br/>
                     <h className='text-center font-bold text-md text-[#0bbee6]'>"From a small ground in Namalere to a magazine in America, and to a radio in the UK, our story is now touching the world."</h>
                   </div>
                 </div>
@@ -102,15 +110,24 @@ const AboutD = () => {
             </motion.div>
             <motion.div>
               <div className='cert'>
-                <div className='flex-2'>
-                  <h1>Sounds Of Brass</h1>
-                  <p className='font-normal text-lg text-white'>Africa Youth Brass Band Official Partner</p>
+                <div className='flex gap-80'>
+                  <div className='flex-2'>
+                  <h1>Official Partner</h1>
+                  <p className='font-semibold text-lg text-blue-400'>Sounds Of Brass Radio, UK.</p>
+                  <p className='text-white'>We are also official African Youth Band Partner of Sounds of Brass Radio, UK.</p>
+                  <p className='text-green-500'>You can see our listing here :
+                    <a className='text-blue-600' href='https://www.sounds-of-brass.co.uk/african-youth-band-partner'> Link address</a> </p>
                   <img src='/images/Sounds.jpg' alt='' className='w-20 h-20 rounded-4xl'/>
+                  <p className='text-white'>Sounds Of Brass Radio is also a Winner of the SME News Uk Enterprise Awards 2026.</p>
                 </div>
                 <div className='flex-3'>
                   <h1>Our Certificate Of Recognition</h1>
                   <img src='/images/cert.jpg' alt='' className='w-80 h-70'/>
                 </div>
+                </div>
+                <p className='mt-10 text-center font-bold text-md text-[#0bbee6]'>
+                    "We are very grateful for this recongnition, and it shows that our band is achieving and trusted by many." 
+                  </p>
               </div>
             </motion.div>
     </div>
