@@ -110,14 +110,17 @@ const AboutD = () => {
             </motion.div>
             <motion.div>
               <div className='cert'>
-                <div className='flex gap-80'>
+                <div className='flex gap-80 relative'>
                   <div className='flex-2'>
-                  <h1>Official Partner</h1>
+                  <div className='flex gap-7'>
+                    <img src='/images/Sounds.jpg' alt='' className='w-15 h-15 rounded-4xl'/>
+                    <h1 className='absolute top-8 left-20'>Official Partner</h1>
+                  </div>
                   <p className='font-semibold text-lg text-blue-400'>Sounds Of Brass Radio, UK.</p>
                   <p className='text-white'>We are also official African Youth Band Partner of Sounds of Brass Radio, UK.</p>
                   <p className='text-green-500'>You can see our listing here :
                     <a className='text-blue-600' href='https://www.sounds-of-brass.co.uk/african-youth-band-partner'> Link address</a> </p>
-                  <img src='/images/Sounds.jpg' alt='' className='w-20 h-20 rounded-4xl'/>
+                    <img src='/images/award.jpeg' alt='' className='w-50 h-20'/>
                   <p className='text-white'>Sounds Of Brass Radio is also a Winner of the SME News Uk Enterprise Awards 2026.</p>
                 </div>
                 <div className='flex-3'>

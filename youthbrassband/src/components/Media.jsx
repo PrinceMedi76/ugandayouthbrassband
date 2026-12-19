@@ -29,7 +29,13 @@ const Media = () => {
         <div className="card" style={{ maxWidth: '18rem' }}>
           <div className="card-body">
             <img src="/images/white3.jpeg" class="card-img" alt="..."/>
-            <h className="text-sm font-semibold">Sounds of Brass Radio UK is a big brass radio station in the United Kingdom.</h>
+            <div className='flex gap-1'>
+              <img src='/images/Sounds.jpg' alt='' className='w-15 h-15 rounded-4xl'/>
+              <p className='card-text'>
+              <span className='text-blue-600 font-medium'>Sounds of Brass Radio UK</span> is a big brass radio station in the United Kingdom.
+            </p>
+            </div>
+            
             <p className="card-text ">
               We are deeply honored to announce that Uganda Youth Brass Band is now the official African 
               Youth Band Partner of Sounds of Brass Radio UK, SME Awards Winner 2026.</p>
@@ -45,7 +51,7 @@ const Media = () => {
             <img src="/images/img6.JPG" class="card-img" alt="..."/>
             <h className="text-sm font-semibold">Drum Corps World Magazine, USA</h>
             <p className="card-text ">
-              UYBB has been featured 2 times in Drum Corps World Magazine, USA</p>
+              UYBB has been featured 3 times in Drum Corps World Magazine, USA</p>
               <p className='card-text'>
                 UYBB first featured by the late Steve Vickers, a well known Drum
                  Corps publisher. He gave our story a voice in America. We will always remember him.
@@ -74,6 +80,28 @@ const Media = () => {
         </div>
       </div>
       </a>
+      </motion.div>
+      <motion.div
+      initial={{opacity:0, x:-40}}
+        whileInView={{opacity:1, x:0}}
+        transition={{duration:0.6}}>
+        <a href='https://www.drumcorpsworld.com/viewer/default.html?pdf=December-01-2026-v55n14.pdf#article=uganda-youth-brass-band-december-2026-update&p=86'>
+            <div className='container'>
+            <div className="card" style={{ maxWidth: '18rem' }}>
+              <div className="card-body">
+                <div className='flex gap-4'>
+                  <img src="/images/3f.jpeg" className='w-30 h-10' />
+                  <img src="/images/3f.jpeg" className='w-30 h-10' />
+                </div>
+                <h className="text-sm font-semibold">Third Edition:.</h>
+                <p className="card-text ">
+                  <span className='text-blue-700'>DECEMBER 1, 2026, Volume 55, Number 14 - Page 86</span><br/>
+                  "The largest DCW issue ever!"
+                    UYBB December Update.</p>
+              </div>
+            </div>
+          </div>
+        </a>
       </motion.div>
     </section>
     </>

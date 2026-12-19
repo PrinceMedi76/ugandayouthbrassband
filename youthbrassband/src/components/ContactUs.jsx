@@ -91,7 +91,7 @@ const ContactUs = () => {
             <a href="tel:+256 744999159">
               <button className="btn-call theme-primary" type="button">
               <MdCall size={20} color="green"/>
-              + 256 744999159
+              +256 788446462
             </button>
             </a>
             <a href="https://wa.me/27744819226">

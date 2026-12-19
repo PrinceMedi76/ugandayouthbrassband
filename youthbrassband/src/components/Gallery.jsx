@@ -12,7 +12,17 @@ const Gallery = () => {
     {id:7, src: "/images/img3.jpg", title: "Photo 7"},
     {id:8, src: "/images/img5.jpg", title: "Photo 8"},
     {id:9, src: "/images/img6.JPG", title: "Photo 9"},
-    {id:10, src: "/images/white2.jpeg", title: "Photo 10"}
+    {id:10, src: "/images/img7.jpg", title: "Photo 10"},
+    {id:11, src: "/images/img8.jpg", title: "Photo 10"},
+    {id:12, src: "/images/img9.jpg", title: "Photo 10"},
+    {id:13, src: "/images/img10.jpg", title: "Photo 10"},
+    {id:14, src: "/images/img10.jpg", title: "Photo 10"},
+    {id:15, src: "/images/img11.jpg", title: "Photo 10"},
+    {id:16, src: "/images/img12.jpg", title: "Photo 10"},
+    {id:17, src: "/images/img13.jpg", title: "Photo 10"},
+    {id:18, src: "/images/img14.jpg", title: "Photo 10"},
+    {id:19, src: "/images/img15.jpg", title: "Photo 10"},
+    {id:20, src: "/images/img16.jpg", title: "Photo 10"},
   ]
 
   return (

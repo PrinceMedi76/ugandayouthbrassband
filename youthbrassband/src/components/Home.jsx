@@ -5,6 +5,59 @@ import { GiMusicalScore } from "react-icons/gi";
 import { GiLovers } from "react-icons/gi";
 
 const Home = () => {
+  const objectives = [
+    {
+      number: "01",
+      title: "Youth Development",
+      description: 
+      "To provide free, structured brass music education and mentorship to at least 100 vulnerable youth aged 8-25 annually in Wakiso District, fostering discipline, self-esteem, and leadership skills.",
+      icon: "🎵"
+    },
+    {
+      number: "02",
+      title: "Access to Instruments",
+      description: 
+      "To acquire, maintain, and equitably distribute musical instruments and training materials to eliminate cost barriers that prevent youth participation in brass music.",
+      icon: "🎺"
+    },
+    {
+      number: "03",
+      title: "Academic and Character Excellence",
+      description: 
+      "To promote academic performance and positive social values by requiring participating youth to maintain school attendance and uphold the Band's Code of Conduct.",
+      icon: "✨"
+    },
+    {
+      number: "04",
+      title: "Community Engagement",
+      description: 
+      "To perform at community events, schools, churches, and national functions to showcase youth talent, promote cultural heritage, and advocate for youth empowerment.",
+      icon: "🎵"
+    },
+    {
+      number: "05",
+      title: "Instrument Training Pipeline",
+      description: 
+      "To train and certify 15 youth annually as junior instructors and instrument technicians to ensure sustainability and peer-to-peer learning within the Band",
+      icon: "🎼"
+    },
+    {
+      number: "06",
+      title: "Partnerships and Resource Mobilization",
+      description: 
+      "To establish strategic partnerships with local government, schools, NGOs, and international donors to secure sustainable funding, instruments, and technical support for the Band's programs.",
+      icon: "💫"
+    },
+    {
+      number: "07",
+      title: "Public Awareness",
+      description: 
+      "To raise public awareness on the role of music in crime prevention, education, and youth development through media, outreach, and advocacy.",
+      icon: "🎯"
+    },
+  ]
+
+
   return (
       <div className="home text-white">
           <motion.div 
@@ -67,6 +120,33 @@ const Home = () => {
       initial={{opacity:0, x:70}}
       whileInView={{opacity:1, x:0}}
       transition={{duration:0.6}}>
+        <div className="donations">
+          <h1>Donations.</h1>
+          <div className="flex gap-10  ">
+            <img src="/images/don1.jpg" alt=".." className="w-90 h-100 rounded-2xl" />
+            <img src="/images/don2.jpg" alt=".." className="w-90 h-100 rounded-2xl" />
+            <img src="/images/don3.jpg" alt=".." className="w-90 h-100 rounded-2xl" />
+          </div>
+          <div className="donations-text">
+            <p>Uganda Youth Brass Band Children receiving and unpacking new donated instruments.</p>
+            <p>Those instruments were donated by <span>"Arturo Sandoval Institute from USA."</span></p>
+          </div>
+        </div>
+      </motion.div>
+      <motion.div>
+        <div className="container don-video relative">
+          <video muted playsInline loop autoPlay width="900">
+            <source src="/images/donvid.mp4" type="video/mp4" className="w-100"/>
+          </video>
+          <marquee className="absolute bottom-5">
+            <p className="text-4xl text-red-500 font-semibold">🎺"Donation" Uganda Youth Brass Band children testing new 🎺🥁instruments on practice grounds in Namalere, Wakiso District.🎺</p>
+          </marquee>
+        </div>
+      </motion.div>
+      <motion.div
+      initial={{opacity:0, x:70}}
+      whileInView={{opacity:1, x:0}}
+      transition={{duration:0.6}}>
         <div className="side">
           <div className="side1 mb-10 flex-2 font-normal text-xl leading-8">
             <h1 className="">Music Lessons</h1>
@@ -119,22 +199,34 @@ const Home = () => {
             </div>
           </div>
           <div className="services-subtitle">
-            <h5>What we do</h5>
-            <h2>Uganda Youth Brass Band <span className="font-light">Projects</span></h2>
-            <p>At UYBB, we're committed to creating lasting change in communities through targeted
-              programs that address critical needs. Our initiatives focus on providing
-               immediate relief while building foundations for sustainable development.</p>
+            <h5>What we Stand For</h5>
+            <h2>Uganda Youth Brass Band <span className="font-light">Objectives</span></h2>
+            <p className="text-xl text-gray-900 font-light">The Uganda Youth Brass Band exists to achieve the following objectives.
+              Building young talent. Inspiring discipline.<br/> Transforming communities through music.
+            </p>
           </div>
-          <div className="aims">
-            <div className="container">
-              <img src="/images/white2.jpeg" alt="" />
-              <img src="/images/white3.jpeg" alt="" />
-              <img src="/images/paradekids.jpeg" alt="" />
-              <img src="/images/schoolkids.jpeg" alt="" />
-              <img src="/images/img4.jpg" alt="" />
-              <img src="/images/img5.jpg" alt="" />
-            </div>
-          </div>
+          <div className="objectives-grid">
+          {objectives.map((item) => (
+            <article className="objective-card" key={item.number}>
+              <div className="objective-top">
+                <span className="objective-number">
+                  {item.number}
+                </span>
+                <span className="objective-icon">
+                  {item.icon}
+                </span>
+              </div>
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+              <div className="objective-line"></div>
+            </article>
+          ))}        </div>
+        <div className="objectives-footer">
+          <p>
+            Together, we are building a generation of
+            disciplined, talented and empowered young people.
+          </p>
+        </div>
         </section>
       </motion.div>
       <div className="sub">
