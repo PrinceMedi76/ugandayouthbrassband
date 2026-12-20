@@ -27,8 +27,29 @@ const VolunterWithUs = () => {
             <div className='volunteer2'>
                 <div className="container">
                     <h1>Get Involved</h1>
-                    <h2>Become a Volunteer with</h2>
-                    <h3>Uganda Youth Brass Band</h3>
+                    <h2>Become a Volunteer with <span className='font-light text-red-600'>Uganda Youth Brass Band</span></h2>
+                    <section className='joinus-context'>
+            <div className='container'>
+                <h1>Volunteer With Us</h1>
+                <h2>Do you love music? Do you love helping members? Please volunteer with Uganda Youth Brass Band.</h2>
+                <p className='font-light text-lg'>
+                    You can volunteer to teach, to mentor, to help at practice, to help at performances, to help with instruments, to help with photos and videos, or to help with fundraising.
+                </p>
+                <p className='font-light text-lg'>
+                    You do not need to be a musician to help. You just need a heart to serve.
+                </p>
+                <p className='font-light text-lg'>
+                    Every hour you give can change a life forever. You will help a member who walks a long distance to practice, who comes hungry, who comes with no hope, to stand on a global stage and smile with pride.
+                </p>
+                <div className='join-head'>
+                    <h className="join">How To Volunteer:</h>
+                </div>
+                <p className='animate-text'>
+                    Please contact us on WhatsApp, Email, or on our Social Media. Tell us how you want to help, and where you are.
+                </p>
+            </div>
+          </section>
+                    
                 <motion.div
                 initial={{opacity:0, y:50}}
                 whileInView={{opacity:1, y:0}}
@@ -56,23 +77,43 @@ const VolunterWithUs = () => {
                 </div>
                 <div className='flex justify-center'>
                     <div className='volunteer-footer'>
-                    <div>
-                        <h className='text-3xl font-bold text-red-500 '>182+</h>
-                        <p className='text-lg font-light'>Children Helped</p>
-                    </div>
-                    <div>
-                        <h className='text-3xl font-bold text-blue-500 '>10+</h>
-                        <p className='text-lg font-light'>Volunteers/ Trainers</p>
-                    </div>
-                    <div>
-                        <h className='text-3xl font-bold text-green-500 '>15+</h>
-                        <p className='text-lg font-light'>Programs Supported</p>
+                        <div>
+                            <h className='text-3xl font-bold text-red-500 '>120+</h>
+                            <p className='text-lg font-light'>Children Helped</p>
+                        </div>
+                        <div>
+                            <h className='text-3xl font-bold text-blue-500 '>10+</h>
+                            <p className='text-lg font-light'>Volunteers/ Trainers</p>
+                        </div>
+                        <div>
+                            <h className='text-3xl font-bold text-green-500 '>15+</h>
+                            <p className='text-lg font-light'>Programs Supported</p>
+                        </div>
                     </div>
                 </div>
-                </div>
+                <section className='give'>
+                    <div className='give-text'>
+                        <h1>Give An Instrument A New Life In Uganda</h1>
+                        <p>
+                            If you have any instrument in your closet, basement, or you no longer use, please we can give it a life in Uganda at Uganda Youth Brass Band. Please help a member to achieve goals and keep the music playing.
+                        </p>
+                        <p>
+                            Your old instrument can become a new future for a member in Uganda.
+                        </p>
+                        <p>
+                            Imagine it: The trumpet you no longer play could be the reason a member in Uganda stays in school. The trombone in your closet could be the reason a member finds hope again. One instrument can change one life forever.
+                        </p>
+                        <p>
+                            Please, do not let your instrument sleep in silence. Let it sing again in Uganda. Let it give hope. Let it keep the music playing.
+                        </p>
+                        <p>
+                            We welcome trumpets, trombones, euphoniums, tenor horns, Baltons, saxophones, Tubas, Sousaphones and any brass instrument in good condition.
+                        </p>
+                    </div>
+                </section>
             </div>
             <div className='volunteer-footer-img'>
-                    <img src="/images/volunteer-bg.jpg" alt="volunteer-footer"/>
+                    <img src="/images/img11.jpg" alt="volunteer-footer"/>
                 </div>
         </motion.div>
         

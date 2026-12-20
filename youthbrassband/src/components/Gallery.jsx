@@ -36,6 +36,10 @@ const Gallery = () => {
            Kampala District Branch,
            practicing, performing, smiling, and dreaming big.
         </p>
+        <div className="justify-center align-middle flex mt-10">
+          <h className="text-3xl text-red-300 font-semibold">Every photo is a story of hope. Every smile is proof
+             that music can change lives</h>
+        </div>
       </div>
       <div className="gallery-images">
         {images.map((images) => (

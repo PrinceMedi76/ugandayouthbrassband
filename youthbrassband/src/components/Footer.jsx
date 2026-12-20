@@ -15,7 +15,7 @@ const Footer = () => {
         transition={{duration:0.6}}>
         <footer className='container footer max-h-full max-w-full justify-between bg-[#066277] p-10'>
         <div className='container-fluid flex  col-12 col-lg-4'>
-            <div className='row gap-2 col-12 col-lg-4'>
+            <div className='row col-12 col-lg-4'>
                 <div className='footer-card relative col-12 col-lg-4' style={{maxWidth: "320px"}}>
                    <div className='card-logo'>
                     <img src="/images/newlogo.png" class="card" alt="..."/>

@@ -50,10 +50,10 @@ const Media = () => {
           <div className="card-body">
             <img src="/images/img6.JPG" class="card-img" alt="..."/>
             <h className="text-sm font-semibold">Drum Corps World Magazine, USA</h>
-            <p className="card-text ">
+            <p className="card-text text-sm">
               UYBB has been featured 3 times in Drum Corps World Magazine, USA</p>
-              <p className='card-text'>
-                UYBB first featured by the late Steve Vickers, a well known Drum
+              <p className='card-text text-sm leading-4'>
+                UYBB first featured on, <span className='text-blue-600'>1st July 2026 Vol 55, page 33,</span> Number 6 by the late Steve Vickers, a well known Drum
                  Corps publisher. He gave our story a voice in America. We will always remember him.
               </p>
           </div>

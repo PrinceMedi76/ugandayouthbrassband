@@ -21,9 +21,26 @@ const JoinUs = () => {
     </motion.div>
     <section className='joinus2'>
         <div className='container'>
+          <section className='joinus-context'>
+            <div className='container'>
+              <h1>Join Uganda Youth Brass Band</h1>
+              <h2>Do you want to learn brass band music? Do you want to belong, to grow, and to become a leader? Please join us.</h2>
+              <p className='text-gray-500 text-3xl font-medium'>We welcome new members.</p>
+              <p className='font-light text-lg'>Here you will learn trumpet, trombone, euphonium, tenor horn, Balton, and saxophone, with discipline, love, and hard work, with no time to relax. You will also learn discipline, life skills, leadership, integrity, excellence, unity, respect, and service.</p>
+              <p className='font-light text-lg'>You do not need your own instrument to join. You do not need experience. You just need a heart to learn and to stay committed.
+                <br/>Come and practice with us. Come and be part of a movement of 102+ members, recognized in the USA and UK.
+              </p>
+              <div className='join-head'>
+                <h className="join">How To Join</h>
+              </div>
+              <p className='animate-text'>Please visit our ground in Namalere, or contact us on
+                  WhatsApp, Email, or on our Social Media or fill out the online form.👇</p>
+            </div>
+          </section>
             <div className='joinus-header'>
                 <p>Join volunteers from 10+ countries around the world</p>
             </div>
+            <p className='raise'>We Raise Talents, Building Futures and Community Development. In Unity We Stand.</p>
                 <div className='joinus-content'>
                     <div className="flex-3 text-start">
                         <h className="font-normal leading-10">Fill the Form and Become a Volunteer</h>

@@ -89,7 +89,7 @@ const About = () => {
                         This partnership is proof that our hard work, discipline, and dedication are being recognized beyond Uganda, in the UK and around the world.
                     </p>
                     <h1>International Recognition</h1>
-                    <p>UYBB has been featured 2 times in Drum Corps World Magazine, USA. You can read the full features on our Media and Press page.</p>
+                    <p>UYBB has been featured 3 times in Drum Corps World Magazine, USA. You can read the full features on our Media and Press page.</p>
                 </div>
             </section>
         </motion.div>

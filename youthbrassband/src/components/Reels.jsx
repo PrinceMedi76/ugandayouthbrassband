@@ -30,6 +30,12 @@ const Reels = () => {
             <h1 className='volunteer '>Uganda Youth Brass Band</h1>
             <h1 className='volunteer'>Instagram Reels</h1>
           </section>
+          <div className='reel-text text-white p-10'>
+            <h className="reel-head">Watch Our Members Play</h>
+            <p>Watch our members practice, perform, and grow. Every reel is real. Every sound is from our ground in Namalere and Luzira.</p>
+            <p>Here you will see our members learning trumpet, trombone, euphonium, tenor horn, Balton, and saxophone, with discipline, love, and hard work, with no time to relax.</p>
+            <p>Please watch, like, share, and follow us. Your share can reach a donor who can help us with an instrument, a vehicle, a practice space, or school support.</p>
+          </div>
           <div className='vtext'>
             <p>Talents</p>
           </div>
