@@ -3,6 +3,16 @@ import { FaHandHoldingMedical } from "react-icons/fa6";
 import { IoSchoolSharp } from "react-icons/io5";
 import { GiMusicalScore } from "react-icons/gi";
 import { GiLovers } from "react-icons/gi";
+import {
+  Music2,
+  GraduationCap,
+  Users,
+  HandHeart,
+  Handshake,
+  Globe,
+  ChartNoAxesCombined,
+  Star
+} from "lucide-react";
 
 const Home = () => {
   const objectives = [
@@ -57,6 +67,57 @@ const Home = () => {
     },
   ]
 
+  const aims = [
+    {
+      icon : Music2,
+      title:"Inspire",
+      description:
+      "To raise talents and to build futures for vulnerable youth in Wakiso District through brass band music."
+    },
+    {
+      icon : GraduationCap,
+      title:"Teach",
+      description:
+      "To give every youth a chance to learn music, no matter their background, by removing the cost barrier of instruments."
+    },
+    {
+      icon : Users,
+      title:"Grow",
+      description:
+      "To help our members grow in discipline, self-esteem, leadership, academic performance, and good character."
+    },
+    {
+      icon : HandHeart,
+      title:"Connect",
+      description:
+      "To develop our community through music, and to showcase our youth talent at community events, schools, churches, and national functions, and to promote our cultural heritage."
+    },
+    {
+      icon : Handshake,
+      title:"Partner",
+      description:
+      " To raise a new generation of junior instructors and instrument technicians from within our own members, so UYBB can grow and sustain itself."
+    },
+    {
+      icon : Globe,
+      title:"Empower",
+      description:
+      "To build strong partnerships with local government, schools, NGOs, and international donors and friends, to secure instruments, funding, and technical support for our programs."
+    },
+    {
+      icon : ChartNoAxesCombined,
+      title:"Develop",
+      description:
+      "To show Uganda and the world the power of music in crime prevention, education, and youth development, and to put our members on the international stage, on the global stage."
+    },
+    {
+      icon : Star,
+      title:"Build a Better Future",
+      description:
+      "To give hope to members from poor backgrounds, from families with no hope. To give them a place where they are loved, where they are seen, and where they matter."
+    },
+  ]
+
 
   return (
       <div className="home text-white">
@@ -78,6 +139,40 @@ const Home = () => {
               <img src="/images/logo.jpg" className="img-thumbnail h-90 w-90" alt="..."></img>
             </div>
         </div>
+      </motion.div>
+      <motion.div
+          initial={{opacity:0, y:90}}
+          whileInView={{opacity:1, y:0}}
+          transition={{duration:0.4}}>
+            <section className="aims-section">
+      <div className="aims-decoration aims-top"></div>
+      <div className="aims-decoration aims-bottom"></div>
+      <div className="aims-container">
+        <div className="aims-heading">
+          <span className="aims-label">OUR AIMS</span>
+          <h2>Our Aims</h2>
+          <p>
+            To nurture talent, inspire music, and build
+            a stronger community through music education.
+          </p>
+          <div className="heading-line"></div>
+        </div>
+        <div className="aims-grid">
+          {aims.map((aim, index) => {
+            const Icon = aim.icon;
+            return (
+              <div className="aim-card" key={index}>
+                <div className="aim-icon">
+                  <Icon size={38} strokeWidth={2.2} />
+                </div>
+                <h3>{aim.title}</h3>
+                <p>{aim.description}</p>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
       </motion.div>
         <motion.div 
     initial={{opacity:0, x:70}}

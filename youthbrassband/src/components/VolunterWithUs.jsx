@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import Navbar from './Navbar'
 import { Link } from 'react-router-dom'
+import {SixteenthNotes} from "lucide-react"
 
 const VolunterWithUs = () => {
   return (
@@ -91,27 +92,30 @@ const VolunterWithUs = () => {
                         </div>
                     </div>
                 </div>
-                <section className='give'>
-                    <div className='give-text'>
-                        <h1>Give An Instrument A New Life In Uganda</h1>
-                        <p>
-                            If you have any instrument in your closet, basement, or you no longer use, please we can give it a life in Uganda at Uganda Youth Brass Band. Please help a member to achieve goals and keep the music playing.
-                        </p>
-                        <p>
-                            Your old instrument can become a new future for a member in Uganda.
-                        </p>
-                        <p>
-                            Imagine it: The trumpet you no longer play could be the reason a member in Uganda stays in school. The trombone in your closet could be the reason a member finds hope again. One instrument can change one life forever.
-                        </p>
-                        <p>
-                            Please, do not let your instrument sleep in silence. Let it sing again in Uganda. Let it give hope. Let it keep the music playing.
-                        </p>
-                        <p>
-                            We welcome trumpets, trombones, euphoniums, tenor horns, Baltons, saxophones, Tubas, Sousaphones and any brass instrument in good condition.
-                        </p>
-                    </div>
-                </section>
             </div>
+            <section className='give'>
+                    <div className='give-context'>
+                        <h className="text-3xl text-[#06488c] font-semibold flex gap-5 mb-15">
+                            <SixteenthNotes size={35}/>Give An Instrument A New Life In Uganda</h>
+                        <ol className='pl-20'>
+                            <li className='mb-10'>
+                            If you have any instrument in your closet, basement, or you no longer use, please we can give it a life in Uganda at Uganda Youth Brass Band. Please help a member to achieve goals and keep the music playing.
+                        </li>
+                        <li>
+                            Your old instrument can become a new future for a member in Uganda.
+                        </li>
+                        <li>
+                            Imagine it: The trumpet you no longer play could be the reason a member in Uganda stays in school. The trombone in your closet could be the reason a member finds hope again. One instrument can change one life forever.
+                        </li>
+                        <li>
+                            Please, do not let your instrument sleep in silence. Let it sing again in Uganda. Let it give hope. Let it keep the music playing.
+                        </li>
+                        <li>
+                            We welcome trumpets, trombones, euphoniums, tenor horns, Baltons, saxophones, Tubas, Sousaphones and any brass instrument in good condition.
+                        </li>
+                        </ol>
+                    </div>
+                </section>  
             <div className='volunteer-footer-img'>
                     <img src="/images/img11.jpg" alt="volunteer-footer"/>
                 </div>

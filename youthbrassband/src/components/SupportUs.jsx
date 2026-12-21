@@ -1,7 +1,6 @@
 import Navbar from "../components/Navbar"
 import {motion} from "motion/react"
 import {Link} from "react-router-dom"
-import { FaShare } from "react-icons/fa6";
 import { IoIosSchool } from "react-icons/io";
 import { MdSpaceDashboard } from "react-icons/md";
 import { FaBusAlt } from "react-icons/fa";
@@ -107,22 +106,39 @@ const SupportUs = () => {
                    <img src="/images/school2.jpg" alt="..." />
                   </div>
                   
-                </div>
-
-                <div class="card">
-                  <div class="card-body">
-                    <div className="icon-div"><GiTrumpet color="yellow" size={20} className="icon"/></div>
-                    <h4 class="card-title fg-success">Donate Instrument</h4>
-                    <p class="card-text"><small class="small fg-2">Give Instrument a New Life</small></p>
-                    <p class="card-text nom">If you have an instrument you no longer use, consider donating it.
-                      A trumpet, trombone, euphonium,<br/> saxophone or bass instrument can become a new beginning.
-                    </p>
-                    <img src="/images/trumpet2.jpg" alt="..." />
-                  </div>
-                  
-                </div>
+                </div><br/>
               </div>
             </div>
+                <section className="down-card">
+                  <div className="container sub">
+                    <div className="cardh flex-2">
+                      <div className="icon-div">
+                        <GiTrumpet color="yellow" size={20} className="icon"/>
+                      </div>
+                      <h className="card-title fg-success font-semibold text-2xl">Donate Instrument</h>
+                      <img src="/images/trumpet2.jpg" alt="..." className="w-50 h-50" />
+                    </div>
+                    <div className="flex-4 text-start">
+                      <h className="card-text text-3xl font-semibold">Give Instrument a New Life in Uganda</h>
+                    <p class="card-text">
+                      If you have any instrument in your closet, basement, or you no longer use, please we can give it a life in Uganda at Uganda Youth Brass Band. Please help a member to achieve goals and keep the music playing.
+                    </p>
+                    <p class="card-text">
+                      Your old instrument can become a new future for a member in Uganda.
+                    </p>
+                    <p class="card-text">
+                      Imagine it: The trumpet you no longer play could be the reason a member in Uganda stays in school. The trombone in your closet could be the reason a member finds hope again. One instrument can change one life forever.
+                    </p>
+                    <p class="card-text">
+                      Please, do not let your instrument sleep in silence. Let it sing again in Uganda. Let it give hope. Let it keep the music playing.
+                    </p>
+                    <p class="card-text">
+                      We welcome trumpets, trombones, euphoniums, tenor horns, Baltons, saxophones, Tubas, Sousaphones and any brass instrument in good condition.
+                    </p>
+                    </div>
+                    
+                  </div>
+                </section>
           </div>
           <h className="head font" id='motto'>
             Motto: "We Raise Talents, Building Futures and Community Development. In Unity We Stand."
