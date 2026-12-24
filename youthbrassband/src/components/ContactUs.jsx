@@ -94,7 +94,7 @@ const ContactUs = () => {
               +256 788446462
             </button>
             </a>
-            <a href="https://wa.me/27744819226">
+            <a href="https://wa.me/256788446462">
               <button className="btn-whatsapp theme-primary" type="button">
               <MdWhatsapp size={20} color="white"/>
               WhatsApp Chat

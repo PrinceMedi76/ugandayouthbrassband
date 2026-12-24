@@ -68,7 +68,7 @@ const Media = () => {
         <div className='container'>
         <div className="card" style={{ maxWidth: '18rem' }}>
           <div className="card-body">
-            <img src="/images/trumpet2.jpg" class="card-img" alt="..."/>
+            <img src="/images/secondfe.jpeg" className="h-40 w-70" alt="..."/>
             <h className="text-sm font-semibold">Second Edition:.</h>
             <p className="card-text ">
               <span className='text-blue-700'>1 November 2026, Vol 55, No 13</span><br/>

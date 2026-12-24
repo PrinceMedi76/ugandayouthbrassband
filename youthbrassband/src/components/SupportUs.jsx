@@ -149,7 +149,7 @@ const SupportUs = () => {
             <p>P.O. Box 214788 Kampala - Uganda</p>
             <p>Namalere, Wakiso District, Uganda</p>
             <p className="flex gap-2"><FaPhoneAlt color="green" size={22}/>Phone: <a href="tel:+256788446462">+256788446462</a> / <a href="tel:+256744999159">+256744999159</a></p>
-            <p className="flex gap-2"><FaWhatsappSquare color="green" size={22}/>WhatsApp: <a href="http://wa.me/27744819226" target="_blank" rel="noopener noreferrer">+27744819226</a></p>
+            <p className="flex gap-2"><FaWhatsappSquare color="green" size={22}/>WhatsApp: <a href="http://wa.me/256788446462" target="_blank" rel="noopener noreferrer">+256788446462</a></p>
             <p className="flex gap-2"><MdEmail size={22} color="blue"/>Email: <a href="mailto:ugandayouthbrassband@gmail.com">ugandayouthbrassband@gmail.com</a></p>
           </div>
           <div className="support-story">

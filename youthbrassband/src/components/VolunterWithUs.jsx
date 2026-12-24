@@ -79,7 +79,7 @@ const VolunterWithUs = () => {
                 <div className='flex justify-center'>
                     <div className='volunteer-footer'>
                         <div>
-                            <h className='text-3xl font-bold text-red-500 '>120+</h>
+                            <h className='text-3xl font-bold text-red-500 '>100+</h>
                             <p className='text-lg font-light'>Children Helped</p>
                         </div>
                         <div>

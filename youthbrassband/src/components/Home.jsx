@@ -212,8 +212,8 @@ const Home = () => {
         </div>
       </motion.div>
       <motion.div
-      initial={{opacity:0, x:70}}
-      whileInView={{opacity:1, x:0}}
+      initial={{opacity:0, y:90}}
+      whileInView={{opacity:1, y:0}}
       transition={{duration:0.6}}>
         <div className="donations">
           <h1>Donations.</h1>
