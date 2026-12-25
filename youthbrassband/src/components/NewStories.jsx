@@ -4,9 +4,9 @@ const NewStories = () => {
   return (
     <div className='news-stories'>
       <Navbar />
-      <section>
+      <section className='news-head'>
         <div className='container'>
-          
+          <h>News and Stories</h>
         </div>
       </section>
     </div>

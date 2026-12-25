@@ -3,6 +3,7 @@ import { FaHandHoldingMedical } from "react-icons/fa6";
 import { IoSchoolSharp } from "react-icons/io5";
 import { GiMusicalScore } from "react-icons/gi";
 import { GiLovers } from "react-icons/gi";
+import CoreValues from "./CoreValues";
 import {
   Music2,
   GraduationCap,
@@ -173,6 +174,12 @@ const Home = () => {
         </div>
       </div>
     </section>
+      </motion.div>
+      <motion.div
+      initial={{opacity:0, x:90}}
+          whileInView={{opacity:1, x:0}}
+          transition={{duration:0.4}}>
+        <CoreValues />
       </motion.div>
         <motion.div 
     initial={{opacity:0, x:70}}

@@ -49,8 +49,8 @@ const Footer = () => {
                         <p class="card-text">P.O. BOX 214788 Kampala - Uganda</p>
                         <p class="card-subtitle font-semibold phone">
                             Phone :<br/>📞  <a href="tel:+256 788446462"> +256 788446462</a> / <a href="tel:+256 744999159">+256 744999159</a></p>
-                        <p class="card-subtitle font-semibold whatsapp">WhatsApp: <a href="https://wa.me/27744819226"
-                        target="_blank" rel="noopener noreferrer">+27744819226</a></p>
+                        <p class="card-subtitle font-semibold whatsapp">WhatsApp: <a href="https://wa.me/256788446462"
+                        target="_blank" rel="noopener noreferrer">+256788446462</a></p>
                         <p class="">Email : 📩<br/> <a href="mailto:ugandayouthbrassband@gmail.com">ugandayouthbrassband@gmail.com</a></p>
                         <p class="text-white">Location : <br/> Maganjo, Namalere Village, Wakiso District.</p>
                     </div>
@@ -81,7 +81,7 @@ const Footer = () => {
         </div>
 
       <div className='footer-copyright flex justify-between pt-20 col-12 col-md-6'>
-        <p>&copy; 2026 Donated By PrinceMedi with ❤️</p>
+        <p>&copy; 2026 Donated By Medi Pro with ❤️ </p>
         <p>Privacy Policy | Terms And Conditions</p>
       </div>
     </footer>
